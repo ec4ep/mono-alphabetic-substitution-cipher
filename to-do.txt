@@ -1,0 +1,6 @@
+- thay thế thư viện nostril
+- thêm name-recognization
+- thêm README cho dự án
+
+hướng phát triển project:
+- giải được bài toán có 1 vài lỗi chính tả hoặc có 1 vài từ vô nghĩa

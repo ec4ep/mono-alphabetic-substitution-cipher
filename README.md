@@ -1,0 +1,2 @@
+Chương trình sử dụng bài toán constraint programming để lần lượt thử gán một từ có độ dài nhỏ nhất trong ciphertext bằng từng chữ có độ dài tương đương trong dictionary các từ english có nghĩa có sẵn, sau đó bắt đầu thay thế từng ký tự đó lên toàn bộ ciphertext và tiếp tục gán cho đến khi toàn bộ plaintext đều có nghĩa, khi đang gán xác định có từ vô nghĩa chương trình cho rằng trường hợp đó là vô nghĩa và gán một từ khác cho từ nhỏ nhất đó lại từ đầu. Thuật toán này cứ lặp lại cho đến khi cuối cùng tìm được toàn bộ plaintext có nghĩa.
+
