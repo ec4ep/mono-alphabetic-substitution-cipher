@@ -1,2 +1,37 @@
-Chương trình sử dụng bài toán constraint programming để lần lượt thử gán một từ có độ dài nhỏ nhất trong ciphertext bằng từng chữ có độ dài tương đương trong dictionary các từ english có nghĩa có sẵn, sau đó bắt đầu thay thế từng ký tự đó lên toàn bộ ciphertext và tiếp tục gán cho đến khi toàn bộ plaintext đều có nghĩa, khi đang gán xác định có từ vô nghĩa chương trình cho rằng trường hợp đó là vô nghĩa và gán một từ khác cho từ nhỏ nhất đó lại từ đầu. Thuật toán này cứ lặp lại cho đến khi cuối cùng tìm được toàn bộ plaintext có nghĩa.
+# Mono-Alphabetic Substitution Cipher Solver
+
+A constraint programming solution for breaking mono-alphabetic substitution ciphers.
+
+## How It Works
+
+This program uses constraint programming to decrypt mono-alphabetic substitution ciphers by:
+
+1. **Finding the shortest word** in the ciphertext
+2. **Matching it** with English dictionary words of the same length
+3. **Applying character substitutions** from the match across the entire ciphertext
+4. **Continuing the process** with the next shortest unmatched words
+5. **Backtracking** when invalid (non-dictionary) words are found
+6. **Repeating** until a complete valid plaintext is discovered
+
+The algorithm systematically tries different word assignments and backtracks when it encounters meaningless words, ensuring it finds a valid decryption where all words are real English words.
+
+## Requirements
+
+- Python 3.x
+
+## How to Run
+
+Simply run:
+
+```bash
+python main.py
+```
+
+## Files
+
+- `main.py` - Main solver implementation
+- `caesar.py` - Caesar cipher utilities
+- `check.py` - Word validation utilities
+- `words-dictionary-custom.json` - English dictionary for validation
+- `abbreviation.json` - Common abbreviations
 
